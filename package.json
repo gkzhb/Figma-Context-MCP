@@ -1,5 +1,5 @@
 {
-  "name": "figma-developer-mcp",
+  "name": "@gkzhb/figma-developer-mcp",
   "version": "0.6.6",
   "mcpName": "io.github.GLips/Figma-Context-MCP",
   "description": "Give your coding agent access to your Figma data. Implement designs in any framework in one-shot.",
@@ -12,6 +12,9 @@
     "dist",
     "README.md"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsup --dts",
     "type-check": "tsc --noEmit",
@@ -39,7 +42,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/GLips/Figma-Context-MCP.git"
+    "url": "git+https://github.com/gkzhb/Figma-Context-MCP.git"
   },
   "homepage": "https://www.framelink.ai",
   "keywords": [
